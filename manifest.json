@@ -1,11 +1,11 @@
 {
-    "version_code":  3,
-    "version_name":  "1.1.0",
-    "apk_url":  "https://github.com/belinzenewtone/LIFEOS-RELEASES/releases/download/v1.1.0/lifeos-1.1.0.apk",
-    "apk_sha256":  "221b18e4449808752bb104e6c69a9ba53651c5ca04e55902887c9836a729c0b1",
-    "size_bytes":  10708353,
+    "version_code":  4,
+    "version_name":  "1.2.0",
+    "apk_url":  "https://github.com/belinzenewtone/LIFEOS-RELEASES/releases/download/v1.2.0/lifeos-1.2.0.apk",
+    "apk_sha256":  "db02ee22a76557472d1201b183fc5ed2460615941197ed3346acb935aab17e42",
+    "size_bytes":  10708357,
     "application_id":  "com.lifeos.lifeos",
     "mandatory":  false,
-    "title":  "Update to 1.1.0",
-    "changelog":  "• New M-Pesa Wrapped in Finance \u003e Insights: swipeable 7-slide annual recap covering cash flow, M-Pesa charges, Fuliza score, Top 5 recipients, peak spending rhythm, and your 2026 money personality.\n• Dual-source Wrapped: generate instantly from your LifeOS data or decrypt \u0026 process an official Safaricom M-Pesa PDF statement 100% offline (with optional sync to LifeOS).\n• Built-in Privacy Mode (masks exact KES amounts and personal contact names) and 9:16 PNG card sharing for X and WhatsApp.\n• Updated core Android, Kotlin 2.5, Jetpack Compose, and security libraries to their latest stable versions."
+    "title":  "Update to 1.2.0",
+    "changelog":  "• Two brand-new full-app visual themes in Settings \u003e Appearance: Paper \u0026 Ink (warm archival paper, editorial serif headlines, hairline rules, flush underline dock) and Neo-Brutalist (high-contrast chalk/obsidian, bold ink borders, hard 3dp offset shadows, bordered accent dock) — both 100% free of Liquid Glass.\n• Full whole-app adaptation: cards, bottom navigation, bottom sheets, top banners, filter chips, date/time pickers, and editor controls all match your chosen look and work with all 10 color palettes in Light \u0026 Dark modes.\n• Upgraded Settings \u003e Appearance with a live look-aware preview card and contextual Liquid Glass controls."
 }
