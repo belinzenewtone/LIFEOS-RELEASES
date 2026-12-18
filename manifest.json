@@ -1,11 +1,11 @@
 {
-  "version_code": 2,
-  "version_name": "1.0.1",
-  "apk_url": "https://github.com/belinzenewtone/LIFEOS-RELEASES/releases/download/v1.0.1/lifeos-1.0.1.apk",
-  "apk_sha256": "73378f3a8a7b7f04fddb77ed5e48d7b006f1a04eba84edd37cb7ca306843dc30",
-  "size_bytes": 4168935,
-  "application_id": "com.lifeos.lifeos",
-  "mandatory": false,
-  "title": "Update to 1.0.1",
-  "changelog": "• Smoother tab switching across Finance (Activity, Bills, Debts, Insights), Tasks (Tasks, Habits, Goals), and the bottom bar — anchored headers with a gliding pill and crisp cross-fade instead of full-screen slides.\n• Eliminated loading-spinner flashes when switching between Finance and Tasks sub-tabs.\n• Upgraded Settings > Appearance with a high-contrast Liquid Glass dock preview and an interactive draggable glass demo right above the On/Off toggle."
+    "version_code":  3,
+    "version_name":  "1.1.0",
+    "apk_url":  "https://github.com/belinzenewtone/LIFEOS-RELEASES/releases/download/v1.1.0/lifeos-1.1.0.apk",
+    "apk_sha256":  "221b18e4449808752bb104e6c69a9ba53651c5ca04e55902887c9836a729c0b1",
+    "size_bytes":  10708353,
+    "application_id":  "com.lifeos.lifeos",
+    "mandatory":  false,
+    "title":  "Update to 1.1.0",
+    "changelog":  "• New M-Pesa Wrapped in Finance \u003e Insights: swipeable 7-slide annual recap covering cash flow, M-Pesa charges, Fuliza score, Top 5 recipients, peak spending rhythm, and your 2026 money personality.\n• Dual-source Wrapped: generate instantly from your LifeOS data or decrypt \u0026 process an official Safaricom M-Pesa PDF statement 100% offline (with optional sync to LifeOS).\n• Built-in Privacy Mode (masks exact KES amounts and personal contact names) and 9:16 PNG card sharing for X and WhatsApp.\n• Updated core Android, Kotlin 2.5, Jetpack Compose, and security libraries to their latest stable versions."
 }
