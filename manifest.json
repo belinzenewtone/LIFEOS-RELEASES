@@ -1,8 +1,11 @@
 {
     "version_code":  5,
     "version_name":  "1.3.0",
+    "application_id":  "com.lifeos.lifeos",
     "apk_url":  "https://github.com/belinzenewtone/LIFEOS-RELEASES/releases/download/v1.3.0/lifeos-1.3.0.apk",
-    "sha256":  "3078a1e94a14748f02fc3a293621572bd68a8ff0a3d84dfe32a7db7bebd6e558",
+    "apk_sha256":  "3078a1e94a14748f02fc3a293621572bd68a8ff0a3d84dfe32a7db7bebd6e558",
     "size_bytes":  10724741,
-    "notes":  "Finance Focus Mode (Settings \u003e Workspace): money-first Home dashboard with cash flow hero, 7-day spend pulse, upcoming bill \u0026 review status, recent M-Pesa activity, and a dedicated 4-tab Finance dock (Home, Activity, Bills \u0026 Debts, Insights). Full 3-theme (Liquid Glass, Paper \u0026 Ink, Neo-Brutalist) coverage across all charts, progress bars, Quick Capture, and M-Pesa Wrapped."
+    "mandatory":  false,
+    "title":  "LifeOS 1.3.0",
+    "changelog":  "Finance Focus Mode (Settings \u003e Workspace): money-first Home dashboard with cash flow hero, 7-day spend pulse, upcoming bill \u0026 review status, recent M-Pesa activity, and a dedicated 4-tab Finance dock (Home, Activity, Bills \u0026 Debts, Insights). Full 3-theme (Liquid Glass, Paper \u0026 Ink, Neo-Brutalist) coverage across all charts, progress bars, Quick Capture, and M-Pesa Wrapped."
 }
